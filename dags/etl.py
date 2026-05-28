@@ -19,11 +19,11 @@ from airflow.utils.trigger_rule import TriggerRule
 from config.emr import CLUSTER_CONFIG
 from config.spark_steps import STEPS
 
-AWS_CONN_ID = os.getenv("AWS_CONN_ID", "aws_default")
-S3_DATA_BUCKET = os.getenv("S3_DATA_BUCKET", "airflow-stock-data")
-LOCAL_CSV_PATH = os.getenv("LOCAL_CSV_PATH", "/opt/airflow/data/stock_details_5_years.csv")
-SPARK_JOB_LOCAL_PATH = os.getenv("SPARK_JOB_LOCAL_PATH", "/opt/airflow/jobs/load_to_iceberg.py")
-SPARK_JOB_S3_KEY = os.getenv("SPARK_JOB_S3_KEY", "scripts/load_to_iceberg.py")
+AWS_CONN_ID = os.getenv("AWS_CONN_ID")
+S3_DATA_BUCKET = os.getenv("S3_DATA_BUCKET")
+LOCAL_CSV_PATH = os.getenv("LOCAL_CSV_PATH")
+SPARK_JOB_LOCAL_PATH = os.getenv("SPARK_JOB_LOCAL_PATH")
+SPARK_JOB_S3_KEY = os.getenv("SPARK_JOB_S3_KEY")
 
 
 @dag(
