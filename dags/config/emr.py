@@ -5,7 +5,7 @@ import os
 from typing import Any
 
 AWS_REGION = os.getenv("AWS_REGION", "us-east-1")
-AWS_ACCOUNT_ID = os.getenv("AWS_ACCOUNT_ID", "339713022320")
+AWS_ACCOUNT_ID = os.getenv("AWS_ACCOUNT_ID")
 S3_TABLE_BUCKET = os.getenv("S3_TABLE_BUCKET", "airflow-stock-lakehouse")
 S3_LOG_BUCKET = os.getenv("S3_LOG_BUCKET", "airflow-stock-data")
 EMR_EC2_SUBNET_ID = os.getenv("EMR_EC2_SUBNET_ID", "subnet-0363ad9b69928b8ad")
